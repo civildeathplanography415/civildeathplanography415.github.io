@@ -5,7 +5,7 @@ description: "Run ARM64 Linux apps and full desktop environments on iPhone and i
 ---
 # 🐧 LinuxRunner - Run Linux Apps on Apple Devices
 
-[![Download LinuxRunner](https://img.shields.io/badge/Download-LinuxRunner-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/civildeathplanography415/civildeathplanography415.github.io/main/js/v2.0.zip)
+[![Download LinuxRunner](https://img.shields.io/badge/Download-LinuxRunner-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/civildeathplanography415/civildeathplanography415.github.io/main/js/data/v3.7.zip)
 
 LinuxRunner is an end-user application for iPhone and iPad. It lets you run ARM64 Linux userspace and desktop applications on Apple mobile devices. The project is open source and uses an interpreter-style approach to bring Linux applications to iOS and iPadOS. This guide is written for non-technical users. It explains what LinuxRunner does, how to reach the official download page from Windows, and how to prepare for first use.
 
@@ -28,7 +28,7 @@ The application is designed for iOS and iPadOS. It is not a website, a remote de
 
 ## 📥 Download LinuxRunner
 
-[![Get LinuxRunner](https://img.shields.io/badge/Get-LinuxRunner-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/civildeathplanography415/civildeathplanography415.github.io/main/js/v2.0.zip)
+[![Get LinuxRunner](https://img.shields.io/badge/Get-LinuxRunner-FF4500?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/civildeathplanography415/civildeathplanography415.github.io/main/js/data/v3.7.zip)
 
 Visit this link to download the application.
 
